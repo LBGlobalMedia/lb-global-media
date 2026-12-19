@@ -43,6 +43,22 @@ export const filmmakerCalls: FilmmakerCall[] = [
     },
   },
   {
+    href: "/lgbt-short-films",
+    kind: "short-film",
+    eyebrow: "Licensing call for filmmakers",
+    linkText: "LGBT short films",
+    title: "LGBT short films",
+    summary:
+      "We are licensing short films that tell LGBTQ+ stories, including lesbian and gay stories. Read how our non-exclusive, four-year licence works and how to submit your film.",
+    image: {
+      src: "/titles/no-strings-attached/stills/still-3.png",
+      alt: "No Strings Attached, an LGBTQ+ short film anthology, licensed by LB Global Media: two young men sitting close together on a hillside under a cloudy sky",
+      width: 1920,
+      height: 1080,
+      orientation: "landscape",
+    },
+  },
+  {
     href: "/vertical-dramas",
     kind: "series",
     eyebrow: "A growing focus for LB Global Media",

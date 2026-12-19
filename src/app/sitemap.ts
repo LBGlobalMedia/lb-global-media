@@ -14,6 +14,7 @@ const routes: { path: string; priority: number; lastModified: string }[] = [
   { path: "/production", priority: 0.8, lastModified: "2026-12-19" },
   { path: "/contact", priority: 0.5, lastModified: "2026-12-19" },
   { path: "/black-cinema-african-short-films", priority: 0.7, lastModified: "2026-12-19" },
+  { path: "/lgbt-short-films", priority: 0.7, lastModified: "2026-12-19" },
   { path: "/vertical-dramas", priority: 0.7, lastModified: "2026-12-19" },
 ];
 
