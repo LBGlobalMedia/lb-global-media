@@ -31,9 +31,9 @@ const heroImageUrl = `${site.url}${imageBase}/hero-cinematographer.jpg`;
 const ogImageUrl = `${site.url}${imageBase}/og-cinematographer.jpg`;
 
 const title =
-  "Black Cinema African Short Films: Submit Your Film for Licensing | LB Global Media";
+  "Black Cinema & African Short Films: Submit | LB Global Media";
 const description =
-  "LB Global Media licenses Black cinema and African short films to streaming platforms worldwide. Learn how our non-exclusive, four-year licence works, what to send and how to submit your film.";
+  "We license Black cinema and African short films to streaming platforms worldwide. Non-exclusive, four-year licence, flat fee. Learn how to submit your film.";
 
 export const metadata: Metadata = {
   title: { absolute: title },
