@@ -9,9 +9,11 @@ export const metadata: Metadata = {
   description: `Get in touch with ${site.name} about licensing, filmmaker submissions, or production partnerships.`,
 };
 
-const paramToType: Record<string, string> = Object.fromEntries(
-  enquiryTypes.map((t) => [t.param, t.value])
-);
+const paramToType: Record<string, string> = {
+  ...Object.fromEntries(enquiryTypes.map((t) => [t.param, t.value])),
+  // Alias used by the filmmaker licensing pages' "Submit your film" buttons.
+  submission: "Filmmaker Submission",
+};
 
 export default async function ContactPage({
   searchParams,

@@ -1,8 +1,9 @@
+import type { ReactNode } from "react";
 import type { Icon } from "@phosphor-icons/react";
 
 export type NumberedItem = {
   title: string;
-  body: string;
+  body: ReactNode;
   /** Shown instead of the "01" numeral when provided. */
   icon?: Icon;
 };

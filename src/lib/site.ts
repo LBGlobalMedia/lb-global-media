@@ -1,5 +1,7 @@
 export const site = {
   name: "LB Global Media",
+  legalName: "Leydenbless Limited",
+  url: "https://www.lbglobalmedia.com",
   email: "info@lbglobalmedia.com",
   description:
     "LB Global Media is an international film production & distribution company curating, producing and distributing feature-length anthologies for global audiences.",
