@@ -12,6 +12,7 @@ import {
 } from "@phosphor-icons/react/ssr";
 import { Container } from "@/components/Container";
 import { Eyebrow } from "@/components/Eyebrow";
+import { FilmmakerCalls } from "@/components/FilmmakerCalls";
 import { SectionHeading } from "@/components/SectionHeading";
 import { DotList } from "@/components/DotList";
 import { NumberedList } from "@/components/NumberedList";
@@ -134,6 +135,21 @@ export default function ProductionPage() {
           <div className="mt-6">
             <DotList items={formats} tone="paper" />
           </div>
+        </Container>
+      </section>
+
+      <section className="border-b rule-on-dark bg-ink-soft py-20">
+        <Container>
+          <SectionHeading
+            eyebrow="For Filmmakers"
+            title="Short Film Licensing Calls"
+            titleFont="mono"
+          />
+          <p className="mt-6 max-w-2xl text-lg leading-relaxed text-paper/70">
+            We are building themed collections of short films. Choose the call
+            that fits your film to see the licensing terms and how to submit.
+          </p>
+          <FilmmakerCalls className="mt-10" />
         </Container>
       </section>
 
