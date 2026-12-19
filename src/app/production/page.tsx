@@ -141,13 +141,14 @@ export default function ProductionPage() {
       <section className="border-b rule-on-dark bg-ink-soft py-20">
         <Container>
           <SectionHeading
-            eyebrow="For Filmmakers"
-            title="Short Film Licensing Calls"
+            eyebrow="Submit Your Work"
+            title="Calls for Filmmakers"
             titleFont="mono"
           />
           <p className="mt-6 max-w-2xl text-lg leading-relaxed text-paper/70">
-            We are building themed collections of short films. Choose the call
-            that fits your film to see the licensing terms and how to submit.
+            We are building themed collections of short films, and we are
+            looking for Southeast Asian vertical dramas. Choose the call that
+            fits your work to see what we are looking for and how to submit.
           </p>
           <FilmmakerCalls className="mt-10" />
         </Container>

@@ -1,16 +1,29 @@
-// The filmmaker licensing pages ("calls") linked from the Production and
-// Catalogue pages. To feature a new call, add an entry here once its page is
-// live: both pages pick it up automatically. Images live in /public.
+// The filmmaker calls (landing pages) linked from the Production and Catalogue
+// pages. To feature a new call, add an entry here once its page is live and
+// the cards pick it up automatically. Images live in /public.
+//
+// kind: "short-film" calls are single short films licensed on our standard
+// terms. "series" calls are agreed project by project. The Catalogue page and
+// the short-film list on /vertical-dramas show "short-film" calls only.
 export type FilmmakerCall = {
   href: string;
+  kind: "short-film" | "series";
   title: string;
   summary: string;
-  image: { src: string; alt: string; width: number; height: number };
+  image: {
+    src: string;
+    alt: string;
+    width: number;
+    height: number;
+    // Portrait images are shown in a small phone frame, never cropped to landscape.
+    orientation: "landscape" | "portrait";
+  };
 };
 
 export const filmmakerCalls: FilmmakerCall[] = [
   {
     href: "/black-cinema-african-short-films",
+    kind: "short-film",
     title: "Black cinema and African short films",
     summary:
       "We are licensing short films by Black, African and diaspora filmmakers for our first Black Cinema anthology. Read how our non-exclusive, four-year licence works and how to submit your film.",
@@ -19,6 +32,21 @@ export const filmmakerCalls: FilmmakerCall[] = [
       alt: "Black cinematographer in a denim jacket and cap adjusting a RED digital cinema camera outdoors",
       width: 1800,
       height: 1201,
+      orientation: "landscape",
+    },
+  },
+  {
+    href: "/vertical-dramas",
+    kind: "series",
+    title: "Southeast Asian vertical dramas",
+    summary:
+      "We are looking for Southeast Asian-themed vertical series, multi-episode stories made for the phone, finished or in development. Terms are agreed project by project.",
+    image: {
+      src: "/vertical-dramas/screen-moonrise.svg",
+      alt: "Illustration of a phone showing a vertical drama series",
+      width: 450,
+      height: 800,
+      orientation: "portrait",
     },
   },
 ];

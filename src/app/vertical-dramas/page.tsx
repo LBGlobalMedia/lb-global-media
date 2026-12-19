@@ -249,7 +249,7 @@ export default function VerticalDramasPage() {
           <h3 className="font-display mt-16 text-2xl font-semibold">
             Short film licensing calls
           </h3>
-          <FilmmakerCalls showSummary={false} className="mt-6" />
+          <FilmmakerCalls kind="short-film" showSummary={false} className="mt-6" />
         </Container>
       </section>
 
