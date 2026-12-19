@@ -32,7 +32,7 @@ Contact: ${site.email}, or the contact form at ${site.url}/contact
 ## For filmmakers
 
 - [Black cinema and African short films](${site.url}/black-cinema-african-short-films): Our call for short films by Black, African and diaspora filmmakers. Licences are non-exclusive, run for four years from the launch date, and pay a flat licence fee with no revenue share. We prefer worldwide rights and require the UK, US, Germany and France.
-- [Vertical dramas](${site.url}/vertical-dramas): Our call for Southeast Asian vertical dramas and multi-episode microdrama series, finished or in development. Terms are agreed project by project.
+- [Vertical dramas](${site.url}/vertical-dramas): Our call for vertical dramas and multi-episode microdrama series, finished or in development. Terms are agreed project by project.
 
 ## Catalogue
 

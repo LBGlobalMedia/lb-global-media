@@ -3,11 +3,14 @@
 // the cards pick it up automatically. Images live in /public.
 //
 // kind: "short-film" calls are single short films licensed on our standard
-// terms. "series" calls are agreed project by project. The Catalogue page and
-// the short-film list on /vertical-dramas show "short-film" calls only.
+// terms. "series" calls are agreed project by project. The Production and
+// Catalogue pages show every call; the "linked below" list on /vertical-dramas
+// shows "short-film" calls only.
 export type FilmmakerCall = {
   href: string;
   kind: "short-film" | "series";
+  // Small label above the title when the card is shown without a section heading.
+  eyebrow: string;
   title: string;
   summary: string;
   image: {
@@ -24,6 +27,7 @@ export const filmmakerCalls: FilmmakerCall[] = [
   {
     href: "/black-cinema-african-short-films",
     kind: "short-film",
+    eyebrow: "Licensing call for filmmakers",
     title: "Black cinema and African short films",
     summary:
       "We are licensing short films by Black, African and diaspora filmmakers for our first Black Cinema anthology. Read how our non-exclusive, four-year licence works and how to submit your film.",
@@ -38,9 +42,10 @@ export const filmmakerCalls: FilmmakerCall[] = [
   {
     href: "/vertical-dramas",
     kind: "series",
-    title: "Southeast Asian vertical dramas",
+    eyebrow: "A growing focus for LB Global Media",
+    title: "Vertical dramas",
     summary:
-      "We are looking for Southeast Asian-themed vertical series, multi-episode stories made for the phone, finished or in development. Terms are agreed project by project.",
+      "We are looking for vertical series, multi-episode stories made for the phone, finished or in development. Terms are agreed project by project.",
     image: {
       src: "/vertical-dramas/screen-moonrise.svg",
       alt: "Illustration of a phone showing a vertical drama series",

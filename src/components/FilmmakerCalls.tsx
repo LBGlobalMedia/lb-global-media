@@ -6,17 +6,18 @@ import { filmmakerCalls, type FilmmakerCall } from "@/lib/filmmakerCalls";
 
 // A stack of cards, one per filmmaker call in src/lib/filmmakerCalls.ts.
 // - `kind` limits the cards to one kind of call (default: all of them).
-// - `eyebrow` is for cards that are not already under a heading giving context.
+// - `showEyebrow` adds each call's eyebrow, for cards that are not already
+//   under a heading giving context.
 // - `showSummary={false}` hides the summary text, which can mention licence
 //   terms, where those should not appear.
 export function FilmmakerCalls({
   kind,
-  eyebrow,
+  showEyebrow = false,
   showSummary = true,
   className = "",
 }: {
   kind?: FilmmakerCall["kind"];
-  eyebrow?: string;
+  showEyebrow?: boolean;
   showSummary?: boolean;
   className?: string;
 }) {
@@ -51,10 +52,10 @@ export function FilmmakerCalls({
             />
           )}
           <div>
-            {eyebrow && <Eyebrow>{eyebrow}</Eyebrow>}
+            {showEyebrow && <Eyebrow>{call.eyebrow}</Eyebrow>}
             <h3
               className={`font-display text-2xl font-semibold leading-tight sm:text-3xl ${
-                eyebrow ? "mt-3" : ""
+                showEyebrow ? "mt-3" : ""
               }`}
             >
               {call.title}

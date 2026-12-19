@@ -144,11 +144,7 @@ export default function CataloguePage() {
             , or email us directly at {site.email}.
           </p>
 
-          <FilmmakerCalls
-            kind="short-film"
-            eyebrow="Licensing call for filmmakers"
-            className="mt-16"
-          />
+          <FilmmakerCalls showEyebrow className="mt-16" />
         </Container>
       </section>
     </>
