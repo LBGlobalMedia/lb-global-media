@@ -9,6 +9,10 @@ type Status = "idle" | "submitting" | "success" | "error";
 
 export function ContactForm({ defaultType }: { defaultType: string }) {
   const [status, setStatus] = useState<Status>("idle");
+  // Mirrors the select so we can show guidance for filmmaker submissions. The
+  // select itself stays uncontrolled, so submission behaviour is unchanged.
+  const [enquiryType, setEnquiryType] = useState(defaultType);
+  const showSubmissionHelp = enquiryType === "Filmmaker Submission";
 
   async function handleSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -121,6 +125,7 @@ export function ContactForm({ defaultType }: { defaultType: string }) {
           id="enquiryType"
           name="Enquiry Type"
           defaultValue={defaultType}
+          onChange={(e) => setEnquiryType(e.target.value)}
           required
           className="mt-2 w-full rounded-lg border border-paper/20 bg-ink px-4 py-3 text-paper focus:border-paper/50 focus:outline-none"
         >
@@ -141,9 +146,17 @@ export function ContactForm({ defaultType }: { defaultType: string }) {
           name="message"
           required
           rows={6}
+          aria-describedby={showSubmissionHelp ? "message-help" : undefined}
           className="mt-2 w-full rounded-lg border border-paper/20 bg-transparent px-4 py-3 text-paper placeholder:text-paper/40 focus:border-paper/50 focus:outline-none"
           placeholder="Tell us a little about your enquiry…"
         />
+        {showSubmissionHelp && (
+          <p id="message-help" className="mt-2 text-base leading-relaxed text-paper/75">
+            Please include a screening link, the title, year and language, and
+            which territories you hold rights for. A private Vimeo link is
+            best.
+          </p>
+        )}
       </div>
 
       {status === "error" && (

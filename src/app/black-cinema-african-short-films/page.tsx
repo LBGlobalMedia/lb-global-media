@@ -7,6 +7,7 @@ import { Eyebrow } from "@/components/Eyebrow";
 import { FactsStrip } from "@/components/FactsStrip";
 import { FaqList } from "@/components/FaqList";
 import { JsonLd } from "@/components/JsonLd";
+import { OtherFilmmakerCalls } from "@/components/OtherFilmmakerCalls";
 import { NumberedList, type NumberedItem } from "@/components/NumberedList";
 import { SectionHeading } from "@/components/SectionHeading";
 import { buildPageJsonLd } from "@/lib/pageJsonLd";
@@ -349,6 +350,8 @@ export default function BlackCinemaAfricanShortFilmsPage() {
           </div>
         </Container>
       </section>
+
+      <OtherFilmmakerCalls currentHref={pagePath} />
 
       <section className="bg-ink py-24">
         <Container className="text-center">

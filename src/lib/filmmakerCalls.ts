@@ -11,6 +11,8 @@ export type FilmmakerCall = {
   kind: "short-film" | "series";
   // Small label above the title when the card is shown without a section heading.
   eyebrow: string;
+  // Short link text used in the "Other filmmaker calls" row.
+  linkText: string;
   title: string;
   summary: string;
   image: {
@@ -28,6 +30,7 @@ export const filmmakerCalls: FilmmakerCall[] = [
     href: "/black-cinema-african-short-films",
     kind: "short-film",
     eyebrow: "Licensing call for filmmakers",
+    linkText: "Black Cinema African short films",
     title: "Black cinema and African short films",
     summary:
       "We are licensing short films by Black, African and diaspora filmmakers for our first Black Cinema anthology. Read how our non-exclusive, four-year licence works and how to submit your film.",
@@ -43,6 +46,7 @@ export const filmmakerCalls: FilmmakerCall[] = [
     href: "/vertical-dramas",
     kind: "series",
     eyebrow: "A growing focus for LB Global Media",
+    linkText: "Vertical dramas",
     title: "Vertical dramas",
     summary:
       "We are looking for vertical series, multi-episode stories made for the phone, finished or in development. Terms are agreed project by project.",

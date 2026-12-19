@@ -7,6 +7,7 @@ import { FactsStrip } from "@/components/FactsStrip";
 import { FaqList } from "@/components/FaqList";
 import { FilmmakerCalls } from "@/components/FilmmakerCalls";
 import { JsonLd } from "@/components/JsonLd";
+import { OtherFilmmakerCalls } from "@/components/OtherFilmmakerCalls";
 import { NumberedList, type NumberedItem } from "@/components/NumberedList";
 import { PhoneFrame } from "@/components/PhoneFrame";
 import { SectionHeading } from "@/components/SectionHeading";
@@ -357,6 +358,8 @@ export default function VerticalDramasPage() {
           </div>
         </Container>
       </section>
+
+      <OtherFilmmakerCalls currentHref={pagePath} />
 
       <section className="bg-paper py-24 text-paper-foreground">
         <Container className="text-center">
