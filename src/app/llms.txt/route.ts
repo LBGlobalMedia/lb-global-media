@@ -31,8 +31,21 @@ Contact: ${site.email}, or the contact form at ${site.url}/contact
 
 ## For filmmakers
 
-- [Black cinema and African short films](${site.url}/black-cinema-african-short-films): Our call for short films by Black, African and diaspora filmmakers. Licences are non-exclusive, run for four years from the launch date, and pay a flat licence fee with no revenue share. We prefer worldwide rights and require the UK, US, Germany and France.
-- [Vertical dramas](${site.url}/vertical-dramas): Our call for vertical dramas and multi-episode microdrama series, finished or in development. Terms are agreed project by project.
+- [Black cinema and African short films](${site.url}/black-cinema-african-short-films): Our call for short films by Black, African and diaspora filmmakers, with the licence terms and how to submit.
+- [Vertical dramas](${site.url}/vertical-dramas): Our call for vertical dramas and multi-episode microdrama series, finished or in development. Terms are agreed project by project, so none are listed.
+
+### Short film licence terms
+
+These apply to short films licensed through the Black cinema and African short films call.
+
+- Non-exclusive licence.
+- Four-year term, starting from the launch date.
+- Flat licence fee only. There is no revenue share and no royalty reporting. We do not publish fee amounts.
+- Worldwide rights are preferred. Any territory the filmmaker does not hold can be geo-blocked.
+- Rights are required for the UK, US, Germany and France.
+- The film cannot be released publicly on YouTube during the licence term.
+
+To submit a film, use the contact form at ${site.url}/contact?type=submission or email ${site.email}.
 
 ## Catalogue
 

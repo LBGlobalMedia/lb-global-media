@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import type { Title } from "@/lib/titles";
+import { posterAlt } from "@/lib/altText";
 import { TrailerButton } from "./TrailerButton";
 
 export function TitleCard({ title }: { title: Title }) {
@@ -15,7 +16,7 @@ export function TitleCard({ title }: { title: Title }) {
       >
         <Image
           src={title.poster}
-          alt={`${title.title} poster`}
+          alt={posterAlt(title)}
           fill
           sizes="(min-width: 1024px) 25vw, (min-width: 640px) 33vw, 50vw"
           className="object-cover transition-transform duration-500 group-hover:scale-105"

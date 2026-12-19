@@ -83,6 +83,7 @@ export function OctagonMedia({
             className="h-full w-full object-cover"
             src={videoSrc}
             poster={posterSrc}
+            aria-label={alt}
             preload="metadata"
             autoPlay
             loop

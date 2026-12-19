@@ -4,6 +4,8 @@ import "./globals.css";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import { site } from "@/lib/site";
+import { JsonLd } from "@/components/JsonLd";
+import { siteJsonLd } from "@/lib/siteJsonLd";
 
 const poppins = Poppins({
   variable: "--font-poppins",
@@ -26,6 +28,9 @@ const lato = Lato({
 });
 
 export const metadata: Metadata = {
+  // Lets relative URLs in page metadata (canonical, Open Graph images) resolve
+  // to the live domain.
+  metadataBase: new URL(site.url),
   title: {
     default: `${site.name} — Global Stories. Curated, Produced & Distributed.`,
     template: `%s — ${site.name}`,
@@ -40,6 +45,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${poppins.variable} ${montserrat.variable} ${lato.variable} h-full antialiased`}
     >
       <body className="flex min-h-full flex-col bg-ink text-paper">
+        <JsonLd data={siteJsonLd} />
         <SiteHeader />
         <main className="flex-1">{children}</main>
         <SiteFooter />

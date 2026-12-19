@@ -16,6 +16,7 @@ import { LogoStrip } from "@/components/LogoStrip";
 import { DotList } from "@/components/DotList";
 import { OCTAGON_CLIP, OctagonMedia } from "@/components/OctagonMedia";
 import { getAllTitles } from "@/lib/titles";
+import { posterAlt } from "@/lib/altText";
 import { site } from "@/lib/site";
 
 const featuredTitleSlugs = [
@@ -203,7 +204,7 @@ export default function HomePage() {
                 <div className="relative aspect-[3/4] w-full overflow-hidden rounded-2xl bg-ink-soft">
                   <Image
                     src={title.poster}
-                    alt={`${title.title} poster`}
+                    alt={posterAlt(title)}
                     fill
                     sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
                     className="object-cover transition-transform duration-500 group-hover:scale-105"

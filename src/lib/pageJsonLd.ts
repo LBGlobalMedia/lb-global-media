@@ -1,9 +1,12 @@
 import { site } from "@/lib/site";
+import { organizationNode } from "@/lib/siteJsonLd";
 
 export type Faq = { q: string; a: string };
 
-// JSON-LD for a standalone landing page: Organization, WebPage,
-// BreadcrumbList (Home > this page) and FAQPage built from the visible FAQ.
+// JSON-LD for a standalone landing page: WebPage, BreadcrumbList
+// (Home > this page) and FAQPage built from the visible FAQ. The Organization
+// and WebSite nodes come from the root layout (siteJsonLd.ts) and are
+// referenced here by @id.
 export function buildPageJsonLd({
   path,
   title,
@@ -24,22 +27,13 @@ export function buildPageJsonLd({
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "Organization",
-        "@id": `${site.url}/#organization`,
-        name: site.name,
-        legalName: site.legalName,
-        url: site.url,
-        email: site.email,
-        logo: `${site.url}/brand/logo.png`,
-      },
-      {
         "@type": "WebPage",
         "@id": `${pageUrl}#webpage`,
         url: pageUrl,
         name: title,
         description,
         inLanguage: "en-GB",
-        publisher: { "@id": `${site.url}/#organization` },
+        publisher: { "@id": organizationNode["@id"] },
         breadcrumb: { "@id": `${pageUrl}#breadcrumb` },
         primaryImageOfPage: { "@type": "ImageObject", url: imageUrl },
       },

@@ -8,6 +8,7 @@ import { Eyebrow } from "@/components/Eyebrow";
 import { CastCrewList } from "@/components/CastCrewList";
 import { EventGalleryLightbox } from "@/components/EventGalleryLightbox";
 import { formatSubtitleLabel, getAllTitles, getTitleBySlug } from "@/lib/titles";
+import { posterAlt, stillAlt } from "@/lib/altText";
 
 export function generateStaticParams() {
   return getAllTitles().map((t) => ({ slug: t.slug }));
@@ -51,7 +52,7 @@ export default async function TitleDetailPage({
           <div className="relative aspect-[3/4] w-full overflow-hidden rounded-2xl bg-ink-soft">
             <Image
               src={title.poster}
-              alt={`${title.title} poster`}
+              alt={posterAlt(title)}
               fill
               sizes="(min-width: 1024px) 40vw, 100vw"
               className="object-cover"
@@ -179,9 +180,9 @@ export default async function TitleDetailPage({
             <h2 className="font-display text-2xl font-semibold">Stills</h2>
             <div className="mt-6">
               <EventGalleryLightbox
-                photos={title.stills.map((src) => ({
+                photos={title.stills.map((src, i) => ({
                   src,
-                  alt: `${title.title} still`,
+                  alt: stillAlt(title, i, title.stills.length),
                 }))}
               />
             </div>

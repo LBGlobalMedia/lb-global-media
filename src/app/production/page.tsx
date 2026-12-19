@@ -28,6 +28,23 @@ export const metadata: Metadata = {
     "LB Global Media develops and supports selected productions and international co-productions across Europe, Asia and Latin America.",
 };
 
+// Alt text written from the photos themselves. Where the slide on screen has
+// readable text, the alt text quotes it.
+const masterclassPhotos = [
+  {
+    src: "/home/masterclass/photo-1.jpg",
+    alt: "Panel speakers seated on stage at the Film Business Masterclass in Bangkok, with a large screen introducing the moderator, Weerada Sucharitkul, CEO and founder of LB Global Media, and the audience in the foreground",
+  },
+  {
+    src: "/home/masterclass/photo-2.jpg",
+    alt: "Speakers seated on stage under a large screen reading Panel 1: How Important is IP for the Future of Thai Filmmakers, with the audience watching at the Film Business Masterclass in Bangkok",
+  },
+  {
+    src: "/home/masterclass/photo-3.jpg",
+    alt: "Six speakers standing together on stage in front of a screen reading Content is King, Distribution is Emperor, IP is Your Asset, at the Film Business Masterclass in Bangkok",
+  },
+];
+
 const focusAreas = [
   "Coming-of-age",
   "LGBTQ+",
@@ -289,12 +306,7 @@ export default function ProductionPage() {
           </p>
 
           <div className="mt-10">
-            <EventGalleryLightbox
-              photos={[1, 2, 3].map((i) => ({
-                src: `/home/masterclass/photo-${i}.jpg`,
-                alt: `Film Business Masterclass, Bangkok, 17 January 2026 — photo ${i}`,
-              }))}
-            />
+            <EventGalleryLightbox photos={masterclassPhotos} />
           </div>
 
           <Eyebrow tone="paper" className="mt-10">Event Partners</Eyebrow>
