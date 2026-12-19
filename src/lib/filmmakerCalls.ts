@@ -51,10 +51,10 @@ export const filmmakerCalls: FilmmakerCall[] = [
     summary:
       "We are licensing short films that tell LGBTQ+ stories, including lesbian and gay stories. Read how our non-exclusive, four-year licence works and how to submit your film.",
     image: {
-      src: "/titles/no-strings-attached/stills/still-3.png",
-      alt: "No Strings Attached, an LGBTQ+ short film anthology, licensed by LB Global Media: two young men sitting close together on a hillside under a cloudy sky",
-      width: 1920,
-      height: 1080,
+      src: "/titles/love-is-never-far/stills/still-1.png",
+      alt: "Love Is Never Far, an LGBTQ+ short film anthology, licensed by LB Global Media: two women riding bicycles side by side along a seafront at dusk",
+      width: 2559,
+      height: 1438,
       orientation: "landscape",
     },
   },

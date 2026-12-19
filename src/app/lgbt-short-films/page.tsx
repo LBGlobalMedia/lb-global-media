@@ -18,10 +18,11 @@ import { site } from "@/lib/site";
 // page.
 //
 // Images are stills and posters from LGBTQ+ titles already in the catalogue:
-// - hero: still 3 from No Strings Attached
-// - portrait images: the Tender Resistance and Love Is Never Far posters
+// - hero: still 1 from Love Is Never Far
+// - portrait images: the Tender Resistance and Stolen Moments posters
 // Other candidate titles with strong stills: Twin Flame, Her Side of the Bed,
-// Stolen Moments, Frisky Business, Where We Begin.
+// Frisky Business. Check that everyone pictured is clearly an adult before
+// using a still on any of these pages.
 //
 // TODO (confirm with Weerada): the facts strip says "Recent releases" because
 // no release-year cut-off has been agreed for this page. The Black cinema page
@@ -35,14 +36,14 @@ const pagePath = "/lgbt-short-films";
 const pageUrl = `${site.url}${pagePath}`;
 const imageBase = pagePath;
 
-const heroStill = "/titles/no-strings-attached/stills/still-3.png";
+const heroStill = "/titles/love-is-never-far/stills/still-1.png";
 const heroAlt =
-  "No Strings Attached, an LGBTQ+ short film anthology, licensed by LB Global Media: two young men sitting close together on a hillside under a cloudy sky";
+  "Love Is Never Far, an LGBTQ+ short film anthology, licensed by LB Global Media: two women riding bicycles side by side along a seafront at dusk";
 const posterOneAlt =
   "Tender Resistance, an LGBTQ+ short film anthology, licensed by LB Global Media";
 const posterTwoAlt =
-  "Love Is Never Far, an LGBTQ+ short film anthology, licensed by LB Global Media";
-const ogImageUrl = `${site.url}${imageBase}/og-lgbt-short-films.jpg`;
+  "Stolen Moments, an LGBTQ+ short film anthology, licensed by LB Global Media";
+const ogImageUrl = `${site.url}${imageBase}/og-lgbt-films.jpg`;
 
 const title = "LGBT Short Films: Submit Your Film | LB Global Media";
 const description =
@@ -231,8 +232,8 @@ export default function LgbtShortFilmsPage() {
           <Image
             src={heroStill}
             alt={heroAlt}
-            width={1920}
-            height={1080}
+            width={2559}
+            height={1438}
             priority
             sizes="(min-width: 1024px) 40vw, 100vw"
             className="aspect-[3/2] w-full rounded-2xl object-cover"
@@ -261,7 +262,7 @@ export default function LgbtShortFilmsPage() {
               width={1200}
               height={1600}
               sizes="(min-width: 1024px) 28rem, 100vw"
-              className="aspect-[4/5] w-full max-w-md justify-self-center rounded-2xl object-cover lg:justify-self-end"
+              className="aspect-[3/4] w-full max-w-md justify-self-center rounded-2xl object-cover lg:justify-self-end"
             />
           </div>
 
@@ -335,12 +336,12 @@ export default function LgbtShortFilmsPage() {
             </div>
           </div>
           <Image
-            src="/titles/love-is-never-far/poster.png"
+            src="/titles/stolen-moments/poster.jpg"
             alt={posterTwoAlt}
-            width={1575}
-            height={2100}
+            width={1200}
+            height={1600}
             sizes="(min-width: 1024px) 28rem, 100vw"
-            className="aspect-[4/5] w-full max-w-md justify-self-center rounded-2xl object-cover lg:justify-self-end"
+            className="aspect-[3/4] w-full max-w-md justify-self-center rounded-2xl object-cover lg:justify-self-end"
           />
         </Container>
       </section>

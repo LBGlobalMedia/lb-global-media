@@ -261,7 +261,7 @@ export default function HorrorShortFilmsPage() {
               width={1200}
               height={1600}
               sizes="(min-width: 1024px) 28rem, 100vw"
-              className="aspect-[4/5] w-full max-w-md justify-self-center rounded-2xl object-cover lg:justify-self-end"
+              className="aspect-[3/4] w-full max-w-md justify-self-center rounded-2xl object-cover lg:justify-self-end"
             />
           </div>
 
@@ -340,7 +340,7 @@ export default function HorrorShortFilmsPage() {
             width={1200}
             height={1600}
             sizes="(min-width: 1024px) 28rem, 100vw"
-            className="aspect-[4/5] w-full max-w-md justify-self-center rounded-2xl object-cover lg:justify-self-end"
+            className="aspect-[3/4] w-full max-w-md justify-self-center rounded-2xl object-cover lg:justify-self-end"
           />
         </Container>
       </section>
