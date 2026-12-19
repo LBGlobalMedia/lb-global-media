@@ -1,8 +1,8 @@
 import type { MetadataRoute } from "next";
+import { getAllTitles } from "@/lib/titles";
 import { site } from "@/lib/site";
 
-// Add new public routes here. Film detail pages (/catalogue/[slug]) are not
-// listed yet.
+// Add new public routes here. Film detail pages come from the catalogue data.
 const routes = [
   "/",
   "/catalogue",
@@ -12,7 +12,11 @@ const routes = [
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  return routes.map((path) => ({
+  const pages = routes.map((path) => ({
     url: path === "/" ? site.url : `${site.url}${path}`,
   }));
+  const films = getAllTitles().map((title) => ({
+    url: `${site.url}/catalogue/${title.slug}`,
+  }));
+  return [...pages, ...films];
 }
