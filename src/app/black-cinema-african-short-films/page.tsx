@@ -4,8 +4,12 @@ import Link from "next/link";
 import { Container } from "@/components/Container";
 import { DotList } from "@/components/DotList";
 import { Eyebrow } from "@/components/Eyebrow";
+import { FactsStrip } from "@/components/FactsStrip";
+import { FaqList } from "@/components/FaqList";
+import { JsonLd } from "@/components/JsonLd";
 import { NumberedList, type NumberedItem } from "@/components/NumberedList";
 import { SectionHeading } from "@/components/SectionHeading";
+import { buildPageJsonLd } from "@/lib/pageJsonLd";
 import { site } from "@/lib/site";
 
 // Image sources (free to use under the Unsplash License, which does not
@@ -174,54 +178,14 @@ const faqs = [
   },
 ];
 
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Organization",
-      "@id": `${site.url}/#organization`,
-      name: site.name,
-      legalName: site.legalName,
-      url: site.url,
-      email: site.email,
-      logo: `${site.url}/brand/logo.png`,
-    },
-    {
-      "@type": "WebPage",
-      "@id": `${pageUrl}#webpage`,
-      url: pageUrl,
-      name: title,
-      description,
-      inLanguage: "en-GB",
-      publisher: { "@id": `${site.url}/#organization` },
-      breadcrumb: { "@id": `${pageUrl}#breadcrumb` },
-      primaryImageOfPage: { "@type": "ImageObject", url: heroImageUrl },
-    },
-    {
-      "@type": "BreadcrumbList",
-      "@id": `${pageUrl}#breadcrumb`,
-      itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: site.url },
-        {
-          "@type": "ListItem",
-          position: 2,
-          name: "Black Cinema African Short Films",
-          item: pageUrl,
-        },
-      ],
-    },
-    {
-      "@type": "FAQPage",
-      "@id": `${pageUrl}#faq`,
-      url: pageUrl,
-      mainEntity: faqs.map((faq) => ({
-        "@type": "Question",
-        name: faq.q,
-        acceptedAnswer: { "@type": "Answer", text: faq.a },
-      })),
-    },
-  ],
-};
+const jsonLd = buildPageJsonLd({
+  path: pagePath,
+  title,
+  description,
+  imageUrl: heroImageUrl,
+  breadcrumbName: "Black Cinema African Short Films",
+  faqs,
+});
 
 const primaryButton =
   "rounded-full bg-gradient-brand px-6 py-3 font-mono text-xs uppercase tracking-widest text-white transition-opacity hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-paper";
@@ -231,12 +195,7 @@ const secondaryButton =
 export default function BlackCinemaAfricanShortFilmsPage() {
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c"),
-        }}
-      />
+      <JsonLd data={jsonLd} />
 
       <section className="pb-16 pt-16 sm:pt-24">
         <Container className="grid grid-cols-1 items-center gap-12 lg:grid-cols-[1.1fr_0.9fr]">
@@ -274,21 +233,7 @@ export default function BlackCinemaAfricanShortFilmsPage() {
         </Container>
       </section>
 
-      <section
-        aria-label="The licence at a glance"
-        className="border-y rule-on-dark"
-      >
-        <Container>
-          <ul className="grid grid-cols-2 gap-px bg-paper/15 lg:grid-cols-4">
-            {facts.map((fact) => (
-              <li key={fact.lead} className="bg-ink px-4 py-8 sm:px-6">
-                <p className="font-display text-xl font-semibold">{fact.lead}</p>
-                <p className="mt-1 text-base text-paper/70">{fact.detail}</p>
-              </li>
-            ))}
-          </ul>
-        </Container>
-      </section>
+      <FactsStrip items={facts} label="The licence at a glance" />
 
       <section className="border-b rule-on-paper bg-paper py-24 text-paper-foreground">
         <Container>
@@ -399,29 +344,8 @@ export default function BlackCinemaAfricanShortFilmsPage() {
       <section className="border-b rule-on-paper bg-paper py-24 text-paper-foreground">
         <Container>
           <SectionHeading title="Questions filmmakers ask" tone="paper" />
-          <div className="mt-12 max-w-4xl border-t rule-on-paper">
-            {faqs.map((faq) => (
-              <details
-                key={faq.q}
-                name="filmmaker-faq"
-                className="group border-b rule-on-paper py-5"
-              >
-                <summary className="flex cursor-pointer list-none items-center justify-between gap-6 rounded-lg focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-grad-violet [&::-webkit-details-marker]:hidden">
-                  <h3 className="font-display text-lg font-semibold">
-                    {faq.q}
-                  </h3>
-                  <span
-                    aria-hidden="true"
-                    className="font-mono text-2xl leading-none text-paper-foreground/60 motion-safe:transition-transform group-open:rotate-45"
-                  >
-                    +
-                  </span>
-                </summary>
-                <p className="mt-4 max-w-3xl text-base leading-relaxed text-paper-foreground/80">
-                  {faq.a}
-                </p>
-              </details>
-            ))}
+          <div className="mt-12">
+            <FaqList items={faqs} name="filmmaker-faq" />
           </div>
         </Container>
       </section>

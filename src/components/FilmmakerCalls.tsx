@@ -5,11 +5,15 @@ import { filmmakerCalls } from "@/lib/filmmakerCalls";
 
 // A stack of cards, one per filmmaker licensing page in src/lib/filmmakerCalls.ts.
 // Pass `eyebrow` when the card is not already under a heading that gives context.
+// Pass `showSummary={false}` where the summary text (which can mention licence
+// terms) should not appear.
 export function FilmmakerCalls({
   eyebrow,
+  showSummary = true,
   className = "",
 }: {
   eyebrow?: string;
+  showSummary?: boolean;
   className?: string;
 }) {
   return (
@@ -36,12 +40,14 @@ export function FilmmakerCalls({
             >
               {call.title}
             </h3>
-            <p className="mt-4 max-w-2xl text-base leading-relaxed text-paper/75">
-              {call.summary}
-            </p>
+            {showSummary && (
+              <p className="mt-4 max-w-2xl text-base leading-relaxed text-paper/75">
+                {call.summary}
+              </p>
+            )}
             <Link
               href={call.href}
-              className="mt-6 inline-block rounded-full bg-gradient-brand px-6 py-3 font-mono text-xs uppercase tracking-widest text-white transition-opacity hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-paper"
+              className={`${showSummary ? "mt-6" : "mt-5"} inline-block rounded-full bg-gradient-brand px-6 py-3 font-mono text-xs uppercase tracking-widest text-white transition-opacity hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-paper`}
             >
               See how to submit
             </Link>

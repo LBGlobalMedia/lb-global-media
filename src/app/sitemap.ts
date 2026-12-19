@@ -9,6 +9,7 @@ const routes = [
   "/production",
   "/contact",
   "/black-cinema-african-short-films",
+  "/vertical-dramas",
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
