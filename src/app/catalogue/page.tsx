@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { Container } from "@/components/Container";
 import { Eyebrow } from "@/components/Eyebrow";
@@ -142,6 +143,35 @@ export default function CataloguePage() {
             </Link>
             , or email us directly at {site.email}.
           </p>
+
+          <div className="mt-16 grid grid-cols-1 items-center gap-8 rounded-2xl border rule-on-dark bg-paper/[0.03] p-6 sm:p-8 md:grid-cols-[18rem_1fr]">
+            <Image
+              src="/black-cinema-african-short-films/hero-cinematographer.jpg"
+              alt="Black cinematographer in a denim jacket and cap adjusting a RED digital cinema camera outdoors"
+              width={1800}
+              height={1201}
+              sizes="(min-width: 768px) 18rem, 100vw"
+              className="aspect-[3/2] w-full rounded-xl object-cover"
+            />
+            <div>
+              <Eyebrow>Licensing call for filmmakers</Eyebrow>
+              <h3 className="font-display mt-3 text-2xl font-semibold leading-tight sm:text-3xl">
+                Black cinema and African short films
+              </h3>
+              <p className="mt-4 max-w-2xl text-base leading-relaxed text-paper/75">
+                We are licensing short films by Black, African and diaspora
+                filmmakers for our first Black Cinema anthology. Read how our
+                non-exclusive, four-year licence works and how to submit your
+                film.
+              </p>
+              <Link
+                href="/black-cinema-african-short-films"
+                className="mt-6 inline-block rounded-full bg-gradient-brand px-6 py-3 font-mono text-xs uppercase tracking-widest text-white transition-opacity hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-paper"
+              >
+                See how to submit
+              </Link>
+            </div>
+          </div>
         </Container>
       </section>
     </>

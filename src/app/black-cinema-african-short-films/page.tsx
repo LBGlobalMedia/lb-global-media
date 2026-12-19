@@ -8,20 +8,22 @@ import { NumberedList, type NumberedItem } from "@/components/NumberedList";
 import { SectionHeading } from "@/components/SectionHeading";
 import { site } from "@/lib/site";
 
-// Image sources (all free to use commercially under the Unsplash License):
-// - hero.jpg and og.jpg: "Vintage Dukane slide projector in smoke" by Jeremy Yap
-//   https://unsplash.com/photos/turned-on-projector-J39X2xX_8CQ
-// - auditorium.jpg: "Empty red cinema seats with aisle" by Felix Mooneeram
-//   https://unsplash.com/photos/red-cinema-chair-evlkOfkQ5rE
-// - film-frame-illustration.svg: original illustration made for this page.
+// Image sources (free to use under the Unsplash License, which does not
+// include model releases for the people pictured):
+// - hero-cinematographer.jpg and og-cinematographer.jpg: photo by CineDirektor FILMS
+//   https://unsplash.com/photos/FZWSCL1blqc
+// - camera-operator.jpg: photo by Muhammad-Taha Ibrahim
+//   https://unsplash.com/photos/mb_W47ZaXXY
+// - gimbal.jpg: photo by Ben Iwara
+//   https://unsplash.com/photos/oNdKp2Fc2eg
 // TODO: swap in stills or posters from Black cinema, African or diaspora titles
 // once the catalogue data identifies any (none are tagged that way today).
 
 const pagePath = "/black-cinema-african-short-films";
 const pageUrl = `${site.url}${pagePath}`;
 const imageBase = pagePath;
-const heroImageUrl = `${site.url}${imageBase}/hero.jpg`;
-const ogImageUrl = `${site.url}${imageBase}/og.jpg`;
+const heroImageUrl = `${site.url}${imageBase}/hero-cinematographer.jpg`;
+const ogImageUrl = `${site.url}${imageBase}/og-cinematographer.jpg`;
 
 const title =
   "Black Cinema African Short Films: Submit Your Film for Licensing | LB Global Media";
@@ -44,7 +46,7 @@ export const metadata: Metadata = {
         url: ogImageUrl,
         width: 1200,
         height: 630,
-        alt: "Vintage slide projector sending a beam of light through smoke in a dark room",
+        alt: "Black cinematographer in a denim jacket and cap adjusting a RED digital cinema camera outdoors",
       },
     ],
   },
@@ -261,13 +263,13 @@ export default function BlackCinemaAfricanShortFilmsPage() {
           </div>
 
           <Image
-            src={`${imageBase}/hero.jpg`}
-            alt="Vintage slide projector sending a beam of light through smoke in a dark room"
+            src={`${imageBase}/hero-cinematographer.jpg`}
+            alt="Black cinematographer in a denim jacket and cap adjusting a RED digital cinema camera outdoors"
             width={1800}
-            height={1200}
+            height={1201}
             priority
             sizes="(min-width: 1024px) 40vw, 100vw"
-            className="aspect-[4/3] w-full rounded-2xl object-cover"
+            className="aspect-[3/2] w-full rounded-2xl object-cover"
           />
         </Container>
       </section>
@@ -305,12 +307,12 @@ export default function BlackCinemaAfricanShortFilmsPage() {
               </p>
             </div>
             <Image
-              src={`${imageBase}/auditorium.jpg`}
-              alt="Rows of empty red cinema seats in a dark auditorium with a lit central aisle"
-              width={1400}
-              height={933}
-              sizes="(min-width: 1024px) 40vw, 100vw"
-              className="aspect-[4/3] w-full rounded-2xl object-cover"
+              src={`${imageBase}/camera-operator.jpg`}
+              alt="Black woman wearing headphones and operating a professional video camera, in black and white"
+              width={1100}
+              height={1650}
+              sizes="(min-width: 1024px) 28rem, 100vw"
+              className="aspect-[4/5] w-full max-w-md justify-self-center rounded-2xl object-cover lg:justify-self-end"
             />
           </div>
 
@@ -384,12 +386,12 @@ export default function BlackCinemaAfricanShortFilmsPage() {
             </div>
           </div>
           <Image
-            src={`${imageBase}/film-frame-illustration.svg`}
-            alt="Illustration of a film frame representing Black cinema and African short films"
-            width={800}
-            height={600}
-            sizes="(min-width: 1024px) 40vw, 100vw"
-            className="w-full rounded-2xl"
+            src={`${imageBase}/gimbal.jpg`}
+            alt="Smiling Black woman in a floral dress holding a camera on a gimbal rig against a grey studio backdrop"
+            width={1100}
+            height={1650}
+            sizes="(min-width: 1024px) 28rem, 100vw"
+            className="aspect-[4/5] w-full max-w-md justify-self-center rounded-2xl object-cover lg:justify-self-end"
           />
         </Container>
       </section>
