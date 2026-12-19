@@ -59,6 +59,22 @@ export const filmmakerCalls: FilmmakerCall[] = [
     },
   },
   {
+    href: "/horror-short-films",
+    kind: "short-film",
+    eyebrow: "Licensing call for filmmakers",
+    linkText: "Horror short films",
+    title: "Horror short films",
+    summary:
+      "We are licensing horror and thriller short films with a distinctive voice. Read how our non-exclusive, four-year licence works and how to submit your film.",
+    image: {
+      src: "/titles/dragged-beneath-the-shadows/stills/still-2.jpg",
+      alt: "Dragged Beneath the Shadows, a horror short film anthology, licensed by LB Global Media: a woman crouched in the dark against a brick wall, in black and white",
+      width: 1920,
+      height: 1080,
+      orientation: "landscape",
+    },
+  },
+  {
     href: "/vertical-dramas",
     kind: "series",
     eyebrow: "A growing focus for LB Global Media",

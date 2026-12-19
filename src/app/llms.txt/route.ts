@@ -33,11 +33,12 @@ Contact: ${site.email}, or the contact form at ${site.url}/contact
 
 - [Black cinema and African short films](${site.url}/black-cinema-african-short-films): Our call for short films by Black, African and diaspora filmmakers, with the licence terms and how to submit.
 - [LGBT short films](${site.url}/lgbt-short-films): Our call for short films that tell LGBTQ+ stories, including lesbian and gay stories, with the same licence terms and how to submit.
+- [Horror short films](${site.url}/horror-short-films): Our call for horror and thriller short films, with the same licence terms and how to submit.
 - [Vertical dramas](${site.url}/vertical-dramas): Our call for vertical dramas and multi-episode microdrama series, finished or in development. Terms are agreed project by project, so none are listed.
 
 ### Short film licence terms
 
-These apply to short films licensed through the Black cinema and African short films call and the LGBT short films call.
+These apply to short films licensed through our short film calls: Black cinema and African short films, LGBT short films, and horror short films.
 
 - Non-exclusive licence.
 - Four-year term, starting from the launch date.
