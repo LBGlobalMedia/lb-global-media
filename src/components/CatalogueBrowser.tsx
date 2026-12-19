@@ -45,7 +45,7 @@ export function CatalogueBrowser({
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             placeholder="Search titles…"
-            className="w-full rounded-full border border-paper/20 bg-transparent px-5 py-2.5 text-sm text-paper placeholder:text-paper/40 focus:border-paper/50 focus:outline-none"
+            className="w-full rounded-full border border-paper/20 bg-transparent px-5 py-2.5 text-sm text-paper placeholder:text-paper/40 focus:border-paper/50 focus:outline-2 focus:outline-offset-2 focus:outline-paper"
           />
         </label>
 

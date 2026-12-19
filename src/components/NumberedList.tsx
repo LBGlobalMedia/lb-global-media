@@ -22,7 +22,7 @@ export function NumberedList({
   titleFont?: "display" | "mono";
 }) {
   const ruleClass = tone === "dark" ? "rule-on-dark" : "rule-on-paper";
-  const numberClass = tone === "dark" ? "text-paper/30" : "text-paper-foreground/30";
+  const numberClass = tone === "dark" ? "text-paper/40" : "text-paper-foreground/50";
   const iconClass = tone === "dark" ? "text-paper/60" : "text-paper-foreground/60";
   const bodyClass = tone === "dark" ? "text-paper/70" : "text-paper-foreground/85";
   const titleFontClass = titleFont === "mono" ? "font-mono" : "font-display";

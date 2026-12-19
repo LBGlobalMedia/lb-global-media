@@ -30,7 +30,7 @@ export function SiteFooter() {
             ))}
           </div>
 
-          <div className="font-mono text-xs uppercase tracking-widest text-paper/40">
+          <div className="font-mono text-xs uppercase tracking-widest text-paper/55">
             <p>LB Global Media is a trading name of Leydenbless Limited.</p>
             <p className="mt-2">
               &copy; {new Date().getFullYear()} {site.name}. All rights reserved.

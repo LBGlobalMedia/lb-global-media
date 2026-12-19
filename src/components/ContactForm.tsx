@@ -97,7 +97,7 @@ export function ContactForm({ defaultType }: { defaultType: string }) {
             name="name"
             type="text"
             required
-            className="mt-2 w-full rounded-lg border border-paper/20 bg-transparent px-4 py-3 text-paper placeholder:text-paper/40 focus:border-paper/50 focus:outline-none"
+            className="mt-2 w-full rounded-lg border border-paper/20 bg-transparent px-4 py-3 text-paper placeholder:text-paper/40 focus:border-paper/50 focus:outline-2 focus:outline-offset-2 focus:outline-paper"
             placeholder="Your full name"
           />
         </div>
@@ -111,7 +111,7 @@ export function ContactForm({ defaultType }: { defaultType: string }) {
             name="email"
             type="email"
             required
-            className="mt-2 w-full rounded-lg border border-paper/20 bg-transparent px-4 py-3 text-paper placeholder:text-paper/40 focus:border-paper/50 focus:outline-none"
+            className="mt-2 w-full rounded-lg border border-paper/20 bg-transparent px-4 py-3 text-paper placeholder:text-paper/40 focus:border-paper/50 focus:outline-2 focus:outline-offset-2 focus:outline-paper"
             placeholder="you@example.com"
           />
         </div>
@@ -127,7 +127,7 @@ export function ContactForm({ defaultType }: { defaultType: string }) {
           defaultValue={defaultType}
           onChange={(e) => setEnquiryType(e.target.value)}
           required
-          className="mt-2 w-full rounded-lg border border-paper/20 bg-ink px-4 py-3 text-paper focus:border-paper/50 focus:outline-none"
+          className="mt-2 w-full rounded-lg border border-paper/20 bg-ink px-4 py-3 text-paper focus:border-paper/50 focus:outline-2 focus:outline-offset-2 focus:outline-paper"
         >
           {enquiryTypes.map((type) => (
             <option key={type.param} value={type.value} className="bg-ink text-paper">
@@ -147,7 +147,7 @@ export function ContactForm({ defaultType }: { defaultType: string }) {
           required
           rows={6}
           aria-describedby={showSubmissionHelp ? "message-help" : undefined}
-          className="mt-2 w-full rounded-lg border border-paper/20 bg-transparent px-4 py-3 text-paper placeholder:text-paper/40 focus:border-paper/50 focus:outline-none"
+          className="mt-2 w-full rounded-lg border border-paper/20 bg-transparent px-4 py-3 text-paper placeholder:text-paper/40 focus:border-paper/50 focus:outline-2 focus:outline-offset-2 focus:outline-paper"
           placeholder="Tell us a little about your enquiry…"
         />
         {showSubmissionHelp && (
