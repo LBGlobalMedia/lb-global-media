@@ -343,6 +343,17 @@ export default function ProductionPage() {
             films to new audiences or helping original stories reach the
             screen.
           </p>
+          <div className="mx-auto mt-10 max-w-2xl rounded-2xl border rule-on-dark bg-paper/[0.03] p-8 text-paper/70">
+            <p>
+              Due to the large number of submissions, we are unable to get back
+              to every project submitted at this time.
+            </p>
+            <p className="mt-4">
+              Although we are involved in the development of a select number of
+              films, series and vertical projects, our focus continues to be on
+              the distribution and syndication of completed films and series.
+            </p>
+          </div>
           <div className="mt-14">
             <Link
               href="/contact?type=partnership"
