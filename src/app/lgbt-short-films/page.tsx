@@ -144,7 +144,7 @@ const submitSteps: NumberedItem[] = [
         <a href={`mailto:${site.email}`} className={linkClass}>
           {site.email}
         </a>
-        . A private Vimeo link is best. Tell us the title, year, language and
+        . Tell us the title, year, language and
         where the film is currently available.
       </>
     ),

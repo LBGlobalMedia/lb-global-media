@@ -13,10 +13,10 @@ const routes: { path: string; priority: number; lastModified: string }[] = [
   { path: "/catalogue", priority: 0.8, lastModified: "2026-12-19" },
   { path: "/production", priority: 0.8, lastModified: "2026-12-30" },
   { path: "/contact", priority: 0.5, lastModified: "2026-12-30" },
-  { path: "/black-cinema-african-short-films", priority: 0.7, lastModified: "2026-12-19" },
-  { path: "/lgbt-short-films", priority: 0.7, lastModified: "2026-12-19" },
-  { path: "/horror-short-films", priority: 0.7, lastModified: "2026-12-19" },
-  { path: "/sci-fi-short-films", priority: 0.7, lastModified: "2026-12-19" },
+  { path: "/black-cinema-african-short-films", priority: 0.7, lastModified: "2026-12-30" },
+  { path: "/lgbt-short-films", priority: 0.7, lastModified: "2026-12-30" },
+  { path: "/horror-short-films", priority: 0.7, lastModified: "2026-12-30" },
+  { path: "/sci-fi-short-films", priority: 0.7, lastModified: "2026-12-30" },
   { path: "/vertical-dramas", priority: 0.7, lastModified: "2026-12-19" },
 ];
 

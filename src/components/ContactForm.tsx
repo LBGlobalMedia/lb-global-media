@@ -67,7 +67,7 @@ export function ContactForm({ defaultType }: { defaultType: string }) {
         </p>
         <p className="mt-3 text-paper/60">
           {showSubmissionHelp
-            ? "Thank you for sending us your film. If it's a fit for something we're working on, we'll be in touch."
+            ? "Thank you for sending us your film. If it's a fit for one of our strategic focuses at this time, we'll be in touch."
             : "We'll get back to you as soon as possible."}
         </p>
       </div>
