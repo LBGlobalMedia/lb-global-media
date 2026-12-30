@@ -168,9 +168,9 @@ export default function ProductionPage() {
             fits your work to see what we are looking for and how to submit.
           </p>
           <p className="mt-8 max-w-2xl rounded-2xl border rule-on-dark bg-paper/[0.03] p-6 text-lg leading-relaxed text-paper/80">
-            We&apos;re a small team and receive a large number of submissions,
-            so we can&apos;t reply to every one. If your film is a fit for
-            something we&apos;re working on, we&apos;ll be in touch.
+            Due to the large number of submissions we receive, we apologise in
+            advance as we are unable to reply to everyone. If your film is a
+            fit for something we&apos;re working on, we&apos;ll be in touch.
           </p>
           <FilmmakerCalls className="mt-10" />
         </Container>
