@@ -66,7 +66,9 @@ export function ContactForm({ defaultType }: { defaultType: string }) {
           <span className="text-gradient">Thank you</span> — message sent.
         </p>
         <p className="mt-3 text-paper/60">
-          We&apos;ll get back to you as soon as possible.
+          {showSubmissionHelp
+            ? "Thank you for sending us your film. If it's a fit for something we're working on, we'll be in touch."
+            : "We'll get back to you as soon as possible."}
         </p>
       </div>
     );
@@ -153,8 +155,7 @@ export function ContactForm({ defaultType }: { defaultType: string }) {
         {showSubmissionHelp && (
           <p id="message-help" className="mt-2 text-base leading-relaxed text-paper/75">
             Please include a screening link, the title, year and language, and
-            which territories you hold rights for. A private Vimeo link is
-            best.
+            which territories you hold rights for.
           </p>
         )}
       </div>

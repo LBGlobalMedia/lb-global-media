@@ -167,6 +167,11 @@ export default function ProductionPage() {
             looking for vertical dramas. Choose the call that
             fits your work to see what we are looking for and how to submit.
           </p>
+          <p className="mt-8 max-w-2xl rounded-2xl border rule-on-dark bg-paper/[0.03] p-6 text-lg leading-relaxed text-paper/80">
+            We&apos;re a small team and receive a large number of submissions,
+            so we can&apos;t reply to every one. If your film is a fit for
+            something we&apos;re working on, we&apos;ll be in touch.
+          </p>
           <FilmmakerCalls className="mt-10" />
         </Container>
       </section>
@@ -345,10 +350,6 @@ export default function ProductionPage() {
           </p>
           <div className="mx-auto mt-10 max-w-2xl rounded-2xl border rule-on-dark bg-paper/[0.03] p-8 text-paper/70">
             <p>
-              Due to the large number of submissions, we are unable to get back
-              to every project submitted at this time.
-            </p>
-            <p className="mt-4">
               Although we are involved in the development of a select number of
               films, series and vertical projects, our focus continues to be on
               the distribution and syndication of completed films and series.
