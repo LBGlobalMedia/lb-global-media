@@ -170,7 +170,8 @@ export default function ProductionPage() {
           <p className="mt-8 max-w-2xl rounded-2xl border rule-on-dark bg-paper/[0.03] p-6 text-lg leading-relaxed text-paper/80">
             Due to the large number of submissions we receive, we apologise in
             advance as we are unable to reply to everyone. If your film is a
-            fit for something we&apos;re working on, we&apos;ll be in touch.
+            fit for one of our strategic focuses at this time, we&apos;ll be in
+            touch.
           </p>
           <FilmmakerCalls className="mt-10" />
         </Container>
